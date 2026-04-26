@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#BA68C8" android:padding="24dp">
+
+    <TextView android:text="Settings" android:textSize="32sp" android:textStyle="bold" android:layout_gravity="center_horizontal" android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+    <Switch android:id="@+id/switchNotifications" android:text="Notifications" android:layout_height="56dp" android:layout_width="wrap_content"/>
+    <Button android:id="@+id/btnBack" android:text="Back to Home" android:layout_height="wrap_content" android:layout_width="match_parent"/>
+</LinearLayout>

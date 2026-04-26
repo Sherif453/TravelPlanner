@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Core -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- App palette (navy + dark) -->
+    <color name="primary">#0B1220</color>        <!-- deep navy -->
+    <color name="primaryDark">#070B13</color>    <!-- darker navy -->
+    <color name="accent">#1D4ED8</color>         <!-- blue accent -->
+
+    <!-- Common surfaces/text -->
+    <color name="background">#0B1220</color>
+    <color name="surface">#0F172A</color>
+
+    <color name="textPrimary">#E2E8F0</color>
+    <color name="textSecondary">#94A3B8</color>
+
+</resources>

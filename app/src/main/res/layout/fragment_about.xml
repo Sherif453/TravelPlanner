@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4DB6AC"
+    android:padding="24dp">
+
+    <TextView
+        android:text="About TravelPlanner"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content" />
+
+    <TextView
+        android:text="TravelPlanner is a simple and friendly travel companion designed to help you plan and organize your trips in one place. You can explore destinations, read short descriptions, and save your favorite places with a single tap. TravelPlanner also lets you plan trips by setting dates, writing notes, and keeping all important details together. Whether you're preparing a vacation or just collecting places you'd love to visit one day, TravelPlanner makes your travel planning easier, faster, and more enjoyable."
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:text="Back to Home"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_marginTop="24dp"/>
+</LinearLayout>

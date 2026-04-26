@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF8A65"
+    android:padding="24dp">
+
+    <TextView android:text="Register" android:textSize="32sp" android:textStyle="bold" android:layout_gravity="center_horizontal" android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+    <EditText android:id="@+id/etName" android:hint="Name" android:layout_height="56dp" android:layout_width="match_parent"/>
+    <EditText android:id="@+id/etEmail" android:hint="Email" android:inputType="textEmailAddress" android:layout_height="56dp" android:layout_width="match_parent"/>
+    <EditText android:id="@+id/etPassword" android:hint="Password" android:inputType="textPassword" android:layout_height="56dp" android:layout_width="match_parent"/>
+    <Button android:id="@+id/btnRegister" android:text="Register" android:layout_height="wrap_content" android:layout_width="match_parent"/>
+    <ProgressBar
+        android:id="@+id/progressBarRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+</LinearLayout>
