@@ -1,6 +1,9 @@
 # TravelPlanner
 
-TravelPlanner is an Android app for planning trips, saving favorite destinations, and managing a simple Firebase-backed user profile. The project uses classic Android views and fragments with Firebase Authentication, Firebase Realtime Database, WorkManager, and AndroidX Navigation.
+TravelPlanner is an Android app for planning trips, saving favorite
+destinations, and managing a simple Firebase-backed user profile. The project
+uses classic Android views and fragments with Firebase Authentication, Firebase
+Realtime Database, WorkManager, and AndroidX Navigation.
 
 ## Features
 
@@ -59,13 +62,6 @@ From PowerShell:
 .\gradlew.bat assembleDebug
 ```
 
-If your `C:` drive is tight on space, use a project-local Gradle cache on `E:`:
-
-```powershell
-$env:GRADLE_USER_HOME='E:\AndroidProjects\.gradle-user'
-.\gradlew.bat assembleDebug
-```
-
 ## Test
 
 ```powershell
@@ -74,17 +70,7 @@ $env:GRADLE_USER_HOME='E:\AndroidProjects\.gradle-user'
 
 ## Notes
 
-- The app currently stores destination/favorites state in-memory through a shared `ViewModel`.
-- Firebase-related behavior depends on your own Firebase project and `google-services.json`.
-- If you publish this repository publicly, keep your own Firebase config file out of source control unless you intentionally want it exposed.
-
-## Verification
-
-This project was verified locally with:
-
-- `assembleDebug`
-- `testDebugUnitTest`
-
-## License
-
-Add your preferred license before publishing publicly.
+- The app currently stores destination/favorites state in-memory through a
+  shared `ViewModel`.
+- Firebase-related behavior depends on your own Firebase project and
+  `google-services.json`.
